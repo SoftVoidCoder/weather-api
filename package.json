@@ -1,0 +1,1 @@
+{ "name": "weather-api", "type": "module", "scripts": { "start": "node weather.js" } }
